@@ -206,3 +206,24 @@ larga continua.
 | Vie 27 nov | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` | ☐ |
 | Sáb 28 nov | Baloncesto: partido (jornada 7, Ciky Oro C.D. Los Urrutias, 17:00) | Día de partido, a cero | Sin entreno estructurado | — |
 | Dom 29 nov | **Semana A — bici larga continua** | Volumen y resistencia específica de bici | Sin carrera después; progresión suave en distancia/desnivel | ☐ |
+
+## Semana del 30 de noviembre al 6 de diciembre de 2026 — quinta semana de la fase Base
+
+**COROS sigue caído** (desde el 31 de octubre, 30º día — un mes exacto hoy)
+— seguimos sin poder confirmar cumplimiento real ni recuperación/carga.
+
+**Fin de semana sin partido**: la jornada 8 de baloncesto no es hasta el
+sábado 12 de diciembre, así que este fin de semana (5-6 dic) está libre de
+baloncesto los dos días. Se mantiene la sesión larga del ciclo el domingo
+como siempre (**Semana B — carrera larga continua**) y el sábado queda sin
+entreno estructurado, igual que cualquier sábado sin partido hasta ahora.
+
+| Fecha | Disciplina | Objetivo | Duración / estructura | Creada en COROS |
+|---|---|---|---|---|
+| Lun 30 nov | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | Ver `rutinas/fuerza.md` — sin confirmar vía COROS (caído) | — |
+| Mar 1 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | 3x400m a 2:33-2:36/100m — sin confirmar vía COROS (caído) | ☐ |
+| Mié 2 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | Sin carrera estructurada — sin confirmar vía COROS (caído) | — |
+| Jue 3 dic | Series de calidad + baloncesto | Sexta semana de calidad en Base | 6x1000m progresivos (Potencia Aeróbica→Umbral→Resistencia Anaeróbica) | ☐ |
+| Vie 4 dic | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` | ☐ |
+| Sáb 5 dic | Libre, sin partido esta semana | Descanso o muy suave si el cuerpo lo pide | Sin entreno estructurado | — |
+| Dom 6 dic | **Semana B — carrera larga continua** | Volumen específico de carrera | Resistencia Aeróbica (5:25-6:24/km), progresión suave | ☐ |
