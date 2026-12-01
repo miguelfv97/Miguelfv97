@@ -46,6 +46,31 @@ maratón del sábado, con datos reales de COROS.
   ningún test formal desde la última vez (umbral de carrera 4:32/km vía
   COROS, FTP 180W sin test independiente) — se actualizará si cambia.
 
+## Avance mensual — octubre y noviembre 2026 (sin datos COROS reales)
+
+No ha sido posible hacer el avance mensual de octubre (recuperación del
+maratón del 3 oct, sin test ni comparación relevante esos días) ni el de
+noviembre con el detalle habitual: **el conector de COROS lleva caído
+desde el 31 de octubre y sigue sin autorizar a fecha de hoy (1 dic,
+32 días seguidos)** — no hay volumen, ritmos ni carga reales que comparar
+para todo noviembre.
+
+Lo que sí se sabe, por lo registrado manualmente día a día en
+`plan/semana-actual.md`:
+- El cumplimiento de sesiones de gimnasio, natación y carrera de calidad
+  ha sido consistente durante noviembre (fase Base, 3 sesiones de fuerza/
+  semana + natación 2x/semana + series de carrera los jueves), sin
+  incidencias reportadas por el atleta.
+- Arrancó el ciclo de 3 semanas del fin de semana (A/B/C) el 7-8 de
+  noviembre y ha completado dos vueltas completas sin choques relevantes
+  con el calendario de baloncesto.
+- Sin test CSS nuevo (el de natación tocaría repetirlo cada 6-8 semanas
+  desde el 2 de octubre, así que ya estaría en ventana) ni test de FTP —
+  zonas de ritmo/potencia sin cambios: carrera umbral 4:27-4:53/km,
+  natación CSS 2:29/100m, bici FTP 180W (sin test independiente).
+- En cuanto el conector vuelva a autorizar, se revisará en bloque todo
+  octubre-noviembre y se podrá dar un avance real con cifras.
+
 ## Plantilla
 
 ### Semana del [FECHA] al [FECHA]
