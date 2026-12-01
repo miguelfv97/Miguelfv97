@@ -2379,3 +2379,112 @@ mención a "FCT" en el resto del documento.
   preparadora sobre la tercera entrega (puntos 4-5), incluyendo posible
   resolución de las tres dudas planteadas en el punto 5.4 (ver §16; la
   numeración antigua "5.4" ahora es "5.3" tras esta fusión).
+
+## 22. CUARTA ENTREGA — Metodología, punto 6 (desde 01/12/2026)
+
+Pepe recibió el documento guía de la preparadora sobre Metodología
+(`documentos_preparadora/PARTE_4_PD_Metodologia.pdf`, guardado en el
+repo). En su documento el punto se numera **6** (en la guía aparece
+como "5" porque su índice no incluye los puntos previos de Pepe).
+Estructura del punto según la guía: 6.1 Principios metodológicos
+generales, 6.2 Estrategias metodológicas, 6.3 Tipología de actividades,
+6.4 Organización del espacio/agrupamientos, 6.5 Organización del
+tiempo/horarios, 6.6 Actividades complementarias y extraescolares, 6.7
+Actividades formativas durante la FEM.
+
+**NOTA CRÍTICA, permanente, a aplicar de aquí en adelante**: la
+metodología es un apartado muy cambiante, que se va completando y
+ajustando a medida que se diseñan las 12 Unidades de Trabajo. **Cada
+vez que añadamos o modifiquemos algo en el diseño de las UT (nuevas
+actividades, dinámicas, agrupamientos, recursos, etc.), hay que
+revisar si ese cambio debe reflejarse también en el punto 6 de
+Metodología**, para mantener la coherencia entre ambos. No dar nunca
+por cerrado el punto 6 de forma definitiva hasta que las 12 UT estén
+diseñadas.
+
+### 22.1 — Introducción general del punto 6 (en curso)
+
+Instrucciones de Pepe: explicar qué es la metodología (un proceso en
+el que el docente aplica la normativa y la forma de trabajo en el
+aula), sin meter todavía el DUA (se deja para "atención a las
+diferencias individuales"), revisando además otras posibles
+indicaciones del documento guía.
+
+**Error detectado en la guía de la preparadora**: propone citar el
+art. 68 de la LO 3/2022 para esta introducción general, pero ese
+artículo trata de "Ofertas y modalidades de impartición de la
+formación" (presencial/semipresencial/virtual/mixta), no de
+metodología en general — verificado literalmente contra el texto
+cacheado (`/tmp/lo3_2022.txt`).
+
+**Artículo correcto encontrado y verificado** (`/tmp/rd659_2023.txt`):
+**art. 13 del RD 659/2023, "Principios pedagógicos"** — "Las
+administraciones promoverán y facilitarán que los equipos docentes
+implicados en cada Grado incorporen metodologías activas que faciliten
+los aprendizajes...". No usado en ningún otro punto del documento, sin
+riesgo de repetición. **Pepe confirma quedarnos con este artículo.**
+
+**Confirmación adicional sobre el DUA**: el mismo RD 659/2023 tiene un
+**art. 15 titulado literalmente "Atención a las diferencias
+individuales"**, que es donde aparece la mención al diseño universal
+("...las alternativas metodológicas de accesibilidad al currículo, de
+adaptación temporal y diseño universal..."). Confirma normativamente
+que la decisión de Pepe de separar metodología general y DUA en dos
+apartados distintos es coherente con la propia estructura del RD.
+
+**Aviso pendiente de resolver con Pepe**: a nivel autonómico, el
+artículo que mejor define "la metodología didáctica" (Decreto 13/2026,
+art. 98) ya se usó en el punto 5.2 (contenidos transversales). Si se
+quiere también aquí, habrá que decidir cómo evitar repetir literalmente
+el mismo texto, o prescindir de la pata autonómica en esta
+introducción. **Sin decidir todavía.**
+
+**Definición académica de "metodología didáctica" — PENDIENTE**: la
+guía pide incluir una definición con autor de Google Académico. Se
+intentó buscar una (UNIR, *Didáctica general*, López Gómez — PDF no
+accesible, error 403; búsqueda de Mallart 2001 sin cita literal
+verificable). **Pepe dijo que esperemos por si él aporta un autor de
+sus propios apuntes.** No hay ninguna definición ni autor cerrado
+todavía — no usar ninguno hasta confirmarlo.
+
+### 22.2 — Punto 6.1, Principios metodológicos generales — CERRADO (01/12/2026)
+
+La guía propone 7 principios (P1-P7). Pepe pidió seleccionar entre 4 y
+6, los más coherentes con Habilidades sociales, dejando fuera el DUA
+(ligado al P1 en la guía) y evitando repetir contenido con el futuro
+punto de actividades complementarias (P7, que se solapa con el 6.6).
+
+**Seleccionados y redactados 5 principios** (P1-P5, texto cerrado):
+1. **La comunicación como eje del aula** (basado en P2 de la guía).
+2. **Participación activa del alumnado** (P3 de la guía).
+3. **Motivación del alumnado** (P4 de la guía).
+4. **Desarrollo de la expresión oral y escrita** (P5 de la guía).
+5. **Integración de las TIC, TAC y TEP** (basado en P6 de la guía,
+   ampliado): la preparadora añade una dimensión más a la que proponía
+   la guía (TIC + TAC), incluyendo también las **TEP** (Tecnologías
+   para el Empoderamiento y la Participación). Pepe dijo "TEC" al
+   relayar la corrección; **verificado por búsqueda web que el término
+   correcto y establecido es TEP, no TEC** (progresión estándar en la
+   literatura: TIC → TAC → TEP, esta última acuñada en relación con
+   Dolors Reig); Pepe confirmó "TEP exacto, eso es".
+
+Texto completo de los 5 principios, ya entregado a Pepe para pegar en
+su plantilla de trabajo (no insertado todavía en ningún docx del
+repo — Pepe lo añade él mismo). Si se necesita recuperarlo, está en el
+historial de esta conversación con fecha 01/12/2026.
+
+**Pendiente inmediato**: pasar al punto 6.2 (Estrategias
+metodológicas), donde Pepe indica que habrá que "transformar estos
+principios generales en estrategias metodológicas".
+
+### Pendiente
+- Terminar la introducción general del punto 6 (falta la definición
+  académica con autor, y decidir la pata autonómica — ver 22.1).
+- Seguir con el 6.2 Estrategias metodológicas.
+- Resto del punto 6 (6.3 a 6.7), según guía de la preparadora.
+- Aplicar la nota crítica permanente de §22: revisar y actualizar el
+  punto 6 cada vez que se añada algo nuevo al diseñar las 12 UT.
+- Sigue pendiente de antes: revisar `EVALUACION_CRITERIAL.pdf` y
+  `BASES_REGULADORAS_CONVOCATORIA.pdf`; barrido de anonimización en
+  `Plantilla_Entrega3_0017_Habilidades_Sociales.docx`; y todo lo
+  recogido en el punto 21.
