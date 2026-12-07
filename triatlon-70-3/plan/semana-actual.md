@@ -227,3 +227,21 @@ entreno estructurado, igual que cualquier sábado sin partido hasta ahora.
 | Vie 4 dic | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` | ☐ |
 | Sáb 5 dic | Libre, sin partido esta semana | Descanso o muy suave si el cuerpo lo pide | Sin entreno estructurado | — |
 | Dom 6 dic | **Semana B — carrera larga continua** | Volumen específico de carrera | Resistencia Aeróbica (5:25-6:24/km), progresión suave | ☐ |
+
+## Semana del 7 al 13 de diciembre de 2026 — sexta semana de la fase Base
+
+**COROS sigue caído** (desde el 31 de octubre, 38º día hoy) — seguimos sin
+poder confirmar cumplimiento real ni recuperación/carga.
+
+**Semana C del ciclo**: la jornada 8 de baloncesto (sábado 12 dic, vs Ciky
+Oro CB Sierramar, fuera, 19:30) deja el domingo 13 libre — toca brick.
+
+| Fecha | Disciplina | Objetivo | Duración / estructura | Creada en COROS |
+|---|---|---|---|---|
+| Lun 7 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | Ver `rutinas/fuerza.md` — sin confirmar vía COROS (caído) | — |
+| Mar 8 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | 3x400m a 2:33-2:36/100m — sin confirmar vía COROS (caído) | ☐ |
+| Mié 9 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | Sin carrera estructurada — sin confirmar vía COROS (caído) | — |
+| Jue 10 dic | Series de calidad + baloncesto | Séptima semana de calidad en Base | 6x1000m progresivos (Potencia Aeróbica→Umbral→Resistencia Anaeróbica) | ☐ |
+| Vie 11 dic | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` | ☐ |
+| Sáb 12 dic | Baloncesto: partido (jornada 8, Ciky Oro CB Sierramar, fuera, 19:30) | Día de partido, a cero | Sin entreno estructurado | — |
+| Dom 13 dic | **Semana C — brick** | Transición y piernas cansadas | Bici moderada-larga (Resistencia Aeróbica-Potencia Aeróbica) + transición rápida + carrera corta suave (Recuperación/Resistencia Aeróbica, 10-20 min) | ☐ |
