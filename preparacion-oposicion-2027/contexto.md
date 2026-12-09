@@ -1358,9 +1358,34 @@ preparadora las opciones 2 y 3, con modificaciones propias:
   en cada UT, de forma que todos los productos finales de las distintas
   UT tengan relación entre sí (coherencia narrativa del hilo conductor
   a través de los productos/trabajos finales, no solo del concepto).
+- **Texto ya redactado por Pepe (confirmado 09/12/2026) sobre el
+  reparto de herramientas por bloque de RA**: "Cada bloque de Unidades
+  de Trabajo, vinculado a uno de los cinco Resultados de Aprendizaje
+  del módulo, aporta una nueva herramienta a dicho maletín: las UT1 y
+  UT2 (RA1) proporcionan las herramientas de comunicación e
+  inteligencia emocional; las UT3 a UT6 (RA2), las herramientas para
+  la integración y el funcionamiento eficaz dentro de un equipo de
+  trabajo; la UT7 (RA3), la herramienta de conducción de reuniones
+  profesionales; las UT8 y UT9 (RA4), las herramientas de gestión de
+  conflictos y toma de decisiones en el ámbito laboral; y, finalmente,
+  de UT10 a UT12 (RA5), las herramientas de evaluación y
+  autoevaluación de la propia competencia social, que permiten al
+  alumnado valorar y mejorar de forma continua su propio desempeño
+  profesional. Cada Unidad de Trabajo culminará, además, con un
+  producto o trabajo final que materializa la herramienta
+  correspondiente, de manera que, al finalizar el módulo, el alumnado
+  disponga de una caja de herramientas propia, completa y
+  personalizada, construida a partir de su propio proceso de
+  aprendizaje."
+- **Aclaración importante (09/12/2026)**: siguen siendo **12
+  herramientas** (una por UT, con su propio producto/trabajo final
+  cada una — no 5), simplemente **agrupadas en 5 familias temáticas**
+  según el RA al que pertenece cada bloque de UT. Se descartó la
+  lectura alternativa (una sola herramienta compuesta por RA, hecha de
+  "trozos" de cada UT) por ser menos fiel al texto ya redactado, que
+  usa "la herramienta correspondiente" en singular por cada UT.
 - Pendiente para la fase de diseño de las UT (aún no iniciada en esta
-  entrega): concretar qué "herramienta" representa cada UT y diseñar el
-  producto final de cada una, conectado con las demás.
+  entrega): concretar el producto final de cada una de las 12 UT.
 
 ## 16. TERCERA ENTREGA — Objetivos y Contenidos (en curso desde 12/11/2026)
 
@@ -2473,17 +2498,68 @@ su plantilla de trabajo (no insertado todavía en ningún docx del
 repo — Pepe lo añade él mismo). Si se necesita recuperarlo, está en el
 historial de esta conversación con fecha 01/12/2026.
 
-**Pendiente inmediato**: pasar al punto 6.2 (Estrategias
-metodológicas), donde Pepe indica que habrá que "transformar estos
-principios generales en estrategias metodológicas".
+### 22.3 — Punto 6.2, Estrategias metodológicas — CERRADO (09/12/2026)
+
+Instrucciones de Pepe: definir estrategias metodológicas como la forma
+de aplicar los principios del 6.1 mediante actuaciones concretas en el
+aula; mencionar que esta PD es de estructura tradicional (no un único
+proyecto/reto que vertebre todo el módulo), incorporando de forma
+transversal en las UT la "caja de herramientas" (ver 2.4); elegir
+Opción 2 "con guiones" de la guía; incluir Aprendizaje-Servicio,
+gamificación (role-playing, dinámicas), aprendizaje significativo,
+aprendizaje cooperativo, uso de tecnologías+IA (TIC/TAC/TEP), conexión
+con el entorno socio-laboral.
+
+**Segunda cita verificada, de Frida Díaz Barriga**: se buscó una
+referencia de Díaz Barriga para la introducción general del punto 6
+(sin éxito para ese fin — su cita define "estrategias de enseñanza",
+no "metodología" en general), pero resultó perfecta para el ítem de
+"aprendizaje significativo" del 6.2:
+
+> **Díaz Barriga Arceo, F., y Hernández Rojas, G. (1999). *Estrategias
+> docentes para un aprendizaje significativo: Una interpretación
+> constructivista.* McGraw-Hill.**
+> Cita textual (cap. 5, verificado directamente del PDF del libro):
+> "De este modo, podríamos definir a las estrategias de enseñanza como
+> los procedimientos o recursos utilizados por el agente de enseñanza
+> para promover aprendizajes significativos."
+
+**Estructura final cerrada** (texto completo entregado a Pepe, no
+insertado todavía en ningún docx del repo — lo añade él mismo; si se
+necesita recuperarlo, está en el historial de esta conversación con
+fecha 09/12/2026):
+- Introducción: cita de Anijovich y Mora (2010, ver 22.2.1 más abajo
+  si se añade, o buscar en el historial) sobre qué son las estrategias
+  de enseñanza, enlazándolo con los principios del 6.1.
+- Párrafo de la "caja de herramientas": programación tradicional +
+  referencia breve al 2.4 (sin repetir el desglose completo de las 12
+  UT, que ya está ahí) + aclaración de las 12 herramientas agrupadas en
+  5 familias por RA (ver corrección en 2.4 arriba).
+- Lista de estrategias **agrupadas en 3 categorías** (no en lista
+  plana, a petición de Pepe, igual que hace la guía):
+  1. **Metodologías activas y enfoque constructivista**: gamificación
+     (role-playing, dinámicas), aprendizaje significativo (Díaz
+     Barriga y Hernández Rojas, 1999), aprendizaje cooperativo.
+  2. **Vinculación con la realidad**: Aprendizaje-Servicio (ApS),
+     conexión con el entorno socio-laboral (enlaza con el 2.3, sin
+     repetirlo).
+  3. **Uso de las tecnologías**: TIC, TAC y TEP, e inteligencia
+     artificial.
+
+**Pendiente inmediato**: pasar al 6.3 (Tipología de actividades).
 
 ### Pendiente
 - Terminar la introducción general del punto 6 (falta la definición
-  académica con autor, y decidir la pata autonómica — ver 22.1).
-- Seguir con el 6.2 Estrategias metodológicas.
-- Resto del punto 6 (6.3 a 6.7), según guía de la preparadora.
+  académica con autor para "metodología" en general — Anijovich y
+  Díaz Barriga no sirven para esto, solo para 6.1/6.2; Pepe intentó
+  descargar un libro de Pozo/Anijovich sin éxito; y decidir la pata
+  autonómica — ver 22.1).
+- Seguir con el 6.3 Tipología de actividades y el resto del punto 6
+  (6.4 a 6.7), según guía de la preparadora.
 - Aplicar la nota crítica permanente de §22: revisar y actualizar el
-  punto 6 cada vez que se añada algo nuevo al diseñar las 12 UT.
+  punto 6 cada vez que se añada algo nuevo al diseñar las 12 UT —
+  ahora incluye también comprobar que las 12 herramientas/productos de
+  la caja de herramientas (2.4) sigan coherentes con lo que se diseñe.
 - Sigue pendiente de antes: revisar `EVALUACION_CRITERIAL.pdf` y
   `BASES_REGULADORAS_CONVOCATORIA.pdf`; barrido de anonimización en
   `Plantilla_Entrega3_0017_Habilidades_Sociales.docx`; y todo lo
