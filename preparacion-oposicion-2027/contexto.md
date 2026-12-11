@@ -2582,28 +2582,39 @@ preguntas para esa tutoría (ver más abajo).
   contenidos, indagación, análisis de experiencias, evaluación.
 
 **Decisión de Pepe: fusionar B y C**, en vez de elegir una sola. Se
-construyó una tabla con:
-- Columna izquierda "Momento" (I. INICIO / II. DESARROLLO / III.
-  CIERRE, celdas fusionadas — formato de la opción B).
-- Columnas "Fase" (etiquetas de Verdú y Valcárcel, 1992 — base
-  académica de la opción C), "Objetivo" y "Tipo de actividad".
+construyó una tabla con **4 columnas y 2 niveles de fusión de celdas**:
+- **Momento** (I. INICIO / II. DESARROLLO / III. CIERRE, fusionada en
+  bloques grandes — formato de la opción B).
+- **Fase** (etiquetas de Verdú y Valcárcel, 1992 — base académica de la
+  opción C), fusionada en bloques más pequeños dentro de cada Momento.
+- **Tipo de actividad** y **Objetivo**: una fila por cada tipo
+  concreto, cada uno con su propio objetivo — **corregido el
+  09/12→11/12/2026**: la primera versión amontonaba varios tipos de
+  actividad dentro de una sola fila de "Fase"; Pepe señaló que en la
+  tabla real de la opción B cada tipo va en su propia fila con su
+  propio objetivo, y así se corrigió. Resultado: 16 tipos de actividad
+  distribuidos en 5 bloques de Fase.
 - **Etiquetas de las fases traducidas/adaptadas al castellano y al
-  módulo** (decisión ya tomada, coherente con el criterio de no dejar
-  anglicismos seguido en el 5.3): "Input / Contenido" → **"Fundamentación
-  teórica"**; "Transferencia / Aplicación" → **"Transferencia
-  profesional"** (conecta directamente con la estrategia de "conexión
-  con el entorno socio-laboral" del 6.2, reforzando coherencia entre
-  apartados); "Práctica" → **"Práctica y simulación"** (explicita el
-  role-playing, eje metodológico del módulo).
-- **Evaluación** situada como fila de "Cierre" (no como 5.ª fase
-  secuencial), con nota a pie de tabla aclarando que las propias
-  autoras la describen como transversal además de final — ahí se
-  incluyen también los datos de refuerzo/recuperación/ampliación.
+  módulo** (coherente con el criterio de no dejar anglicismos seguido
+  en el 5.3): "Input / Contenido" → **"Fundamentación teórica"**;
+  "Transferencia / Aplicación" → **"Transferencia profesional"**
+  (conecta con la estrategia de "conexión con el entorno socio-laboral"
+  del 6.2); "Práctica" → **"Práctica y simulación"** (explicita el
+  role-playing). Dentro de "Fundamentación teórica" se incluyen, cada
+  uno en su fila, los 6 tipos que dio la preparadora en el vídeo
+  (explicación de contenidos, descubrimiento, indagación, análisis de
+  experiencias, comprobación, consolidación); dentro de "Práctica y
+  simulación", práctica activa/role-playing, resolución de casos y
+  actividades intermodulares (enlaza con el 5.3).
+- **Evaluación** situada como fase de "Cierre" (no como 5.ª fase
+  secuencial), con 3 filas (Refuerzo, Recuperación, Ampliación) y nota
+  a pie de tabla aclarando que las propias autoras la describen también
+  como transversal, no solo final.
 
-Documento enviado a Pepe (`Punto_6.3_Tipologia_Actividades_BORRADOR.docx`,
-apaisado), marcado explícitamente como BORRADOR, para que lo lleve
-también a la tutoría del martes y lo valide con la preparadora antes de
-darlo por definitivo. **No cerrado todavía.**
+Documento final enviado a Pepe (`Punto_6.3_Tipologia_Actividades_BORRADOR.docx`,
+apaisado, 17 filas), marcado explícitamente como BORRADOR, para que lo
+lleve también a la tutoría del martes y lo valide con la preparadora
+antes de darlo por definitivo. **No cerrado todavía.**
 
 **Guion de preguntas preparado para la tutoría del martes**:
 1. ¿Es obligatorio usar literalmente las etiquetas de B o C, o se
