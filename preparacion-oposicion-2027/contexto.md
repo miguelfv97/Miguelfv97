@@ -2554,8 +2554,80 @@ fecha 09/12/2026):
   Díaz Barriga no sirven para esto, solo para 6.1/6.2; Pepe intentó
   descargar un libro de Pozo/Anijovich sin éxito; y decidir la pata
   autonómica — ver 22.1).
-- Seguir con el 6.3 Tipología de actividades y el resto del punto 6
-  (6.4 a 6.7), según guía de la preparadora.
+### 22.4 — Punto 6.3, Tipología de actividades — BORRADOR (11/12/2026), pendiente de tutoría del martes
+
+La guía da 3 opciones (A, B, C). Pepe pidió centrarse en comparar B
+(tabla de 3 momentos: Inicio/Desarrollo/Cierre, sin autor) y C
+(narrativa en 4 fases + 1 transversal, con autor: Verdú, M., y
+Valcárcel, M. (1992). *Tipología de actividades de enseñanza-aprendizaje*.
+El Guiniguada — **la preparadora confirmó en vídeo que se puede
+reutilizar esta misma referencia tal cual**, sin necesidad de buscar un
+autor propio distinto, a diferencia de otras veces).
+
+Pepe no termina de entender bien varios términos del apartado (p. ej.
+"comprobación"/"consolidación"/"afianzamiento" como sinónimos
+solapados, "indagación" vs. "investigación", el anglicismo "Input") y
+tiene cita con la preparadora el **martes 15/12/2026** para resolver
+dudas. Se le ayudó a explicar el apartado y a preparar un guion de
+preguntas para esa tutoría (ver más abajo).
+
+**Datos del vídeo, no escritos en el PDF de la guía**:
+- La actividad de motivación/introducción debe incluir explícitamente:
+  explicación de contenidos, criterios de evaluación, criterios de
+  calificación, actividades ponderables, y el objetivo perseguido
+  (detectar conocimiento previo, resaltar contenidos clave, conectar
+  con el mundo laboral para motivar).
+- Las actividades de desarrollo (puntos 2-5 de la opción A) deben
+  incluir: descubrimiento, comprobación, consolidación, explicación de
+  contenidos, indagación, análisis de experiencias, evaluación.
+
+**Decisión de Pepe: fusionar B y C**, en vez de elegir una sola. Se
+construyó una tabla con:
+- Columna izquierda "Momento" (I. INICIO / II. DESARROLLO / III.
+  CIERRE, celdas fusionadas — formato de la opción B).
+- Columnas "Fase" (etiquetas de Verdú y Valcárcel, 1992 — base
+  académica de la opción C), "Objetivo" y "Tipo de actividad".
+- **Etiquetas de las fases traducidas/adaptadas al castellano y al
+  módulo** (decisión ya tomada, coherente con el criterio de no dejar
+  anglicismos seguido en el 5.3): "Input / Contenido" → **"Fundamentación
+  teórica"**; "Transferencia / Aplicación" → **"Transferencia
+  profesional"** (conecta directamente con la estrategia de "conexión
+  con el entorno socio-laboral" del 6.2, reforzando coherencia entre
+  apartados); "Práctica" → **"Práctica y simulación"** (explicita el
+  role-playing, eje metodológico del módulo).
+- **Evaluación** situada como fila de "Cierre" (no como 5.ª fase
+  secuencial), con nota a pie de tabla aclarando que las propias
+  autoras la describen como transversal además de final — ahí se
+  incluyen también los datos de refuerzo/recuperación/ampliación.
+
+Documento enviado a Pepe (`Punto_6.3_Tipologia_Actividades_BORRADOR.docx`,
+apaisado), marcado explícitamente como BORRADOR, para que lo lleve
+también a la tutoría del martes y lo valide con la preparadora antes de
+darlo por definitivo. **No cerrado todavía.**
+
+**Guion de preguntas preparado para la tutoría del martes**:
+1. ¿Es obligatorio usar literalmente las etiquetas de B o C, o se
+   pueden adaptar/renombrar (como se ha hecho aquí)?
+2. ¿Es correcto fusionar el formato tabla de B con el contenido teórico
+   de C, o la preparadora prefiere una de las dos tal cual?
+3. La fase "Transferencia profesional", ¿es obligatoria en cada UT o
+   solo en algunas?
+4. ¿Cuántos tipos de actividad se esperan como mínimo/máximo en este
+   apartado, antes de desarrollar las UT en detalle?
+5. La explicación de "criterios de calificación y actividades
+   ponderables" al inicio de cada UT (dato del vídeo), ¿va aquí de
+   forma general o se repite en cada una de las 12 UT?
+
+### Pendiente
+- **Confirmar el 6.3 con la preparadora el martes 15/12/2026** y cerrar
+  definitivamente según su respuesta a las 5 preguntas de arriba.
+- Terminar la introducción general del punto 6 (falta la definición
+  académica con autor para "metodología" en general — Anijovich y
+  Díaz Barriga no sirven para esto, solo para 6.1/6.2; Pepe intentó
+  descargar un libro de Pozo/Anijovich sin éxito; y decidir la pata
+  autonómica — ver 22.1).
+- Seguir con el resto del punto 6 (6.4 a 6.7), según guía de la
+  preparadora.
 - Aplicar la nota crítica permanente de §22: revisar y actualizar el
   punto 6 cada vez que se añada algo nuevo al diseñar las 12 UT —
   ahora incluye también comprobar que las 12 herramientas/productos de
