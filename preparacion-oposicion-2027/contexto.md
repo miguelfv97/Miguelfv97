@@ -2612,9 +2612,15 @@ construyó una tabla con **4 columnas y 2 niveles de fusión de celdas**:
   como transversal, no solo final.
 
 Documento final enviado a Pepe (`Punto_6.3_Tipologia_Actividades_BORRADOR.docx`,
-apaisado, 17 filas), marcado explícitamente como BORRADOR, para que lo
-lleve también a la tutoría del martes y lo valide con la preparadora
-antes de darlo por definitivo. **No cerrado todavía.**
+17 filas), marcado explícitamente como BORRADOR, para que lo lleve
+también a la tutoría del martes y lo valide con la preparadora antes de
+darlo por definitivo. **No cerrado todavía.**
+
+**Ajuste de formato (11/12/2026)**: Pepe pidió comprimir la tabla para
+que ocupara una sola cara de Word. Se rehízo en vertical (A4, márgenes
+1134 twips, iguales a los de su documento real), con letra de tabla
+reducida a 8pt y márgenes de celda mínimos. Comprobado con LibreOffice
+(conversión a PDF y recuento de páginas) que cabe en 1 página exacta.
 
 **Guion de preguntas preparado para la tutoría del martes**:
 1. ¿Es obligatorio usar literalmente las etiquetas de B o C, o se
