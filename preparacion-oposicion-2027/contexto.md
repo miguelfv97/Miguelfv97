@@ -2628,6 +2628,13 @@ antes de darlo por definitivo. **No cerrado todavía.**
 5. La explicación de "criterios de calificación y actividades
    ponderables" al inicio de cada UT (dato del vídeo), ¿va aquí de
    forma general o se repite en cada una de las 12 UT?
+6. La guía pide explícitamente "explicar cómo se harían o
+   desarrollarían en vuestra PD, con ejemplo si es posible" — el
+   borrador actual solo tiene tabla + nota a pie, sin párrafo de cierre
+   con ejemplos. Pepe decidió (11/12/2026) dejarlo así de momento y
+   preguntar directamente si la tabla con su columna de "Objetivo" ya
+   es "explicación" suficiente, o si hace falta añadir ejemplos
+   concretos tras la tabla.
 
 ### Pendiente
 - **Confirmar el 6.3 con la preparadora el martes 15/12/2026** y cerrar
