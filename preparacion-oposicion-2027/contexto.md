@@ -2706,6 +2706,16 @@ tamaño final: **2,8 pulgadas de ancho**. Cabe en 1 página, comprobado
 con LibreOffice. **No insertado todavía en ningún docx del repo** — lo
 añade él mismo.
 
+**Incidencia de calidad (12/12/2026)**: al copiar la imagen desde el
+Word embebido y pegarla en Google Docs (donde trabaja Pepe), se veía
+borrosa al ampliarla — típico de que el portapapeles capta una captura
+al tamaño mostrado en pantalla, no el archivo original. Solución:
+regenerada la figura a 400 dpi (antes 220 dpi, ahora 3830×3080 px,
+`draw_classroom_v3.py` en `/tmp`, no en el repo) y enviada como archivo
+de imagen independiente (`figura_aula_hires.png`) para que Pepe la
+inserte directamente en Google Docs ("Insertar → Imagen → Subir desde
+el ordenador"), sin pasar por el portapapeles de Word.
+
 ### Pendiente
 - **Confirmar el 6.3 con la preparadora el martes 15/12/2026** y cerrar
   definitivamente según su respuesta a las 6 preguntas preparadas.
