@@ -2642,20 +2642,86 @@ reducida a 8pt y márgenes de celda mínimos. Comprobado con LibreOffice
    es "explicación" suficiente, o si hace falta añadir ejemplos
    concretos tras la tabla.
 
+### 22.5 — Punto 6.4, Organización del espacio/Agrupamientos — CERRADO (12/12/2026)
+
+Instrucciones de Pepe (relayadas del vídeo): dejar claro cómo se
+organiza el espacio y cómo se transita entre agrupamientos; secuencia
+habitual dentro de una UT: **gran grupo → pequeño grupo → parejas →
+individual**; las actividades tipo "refuerzo"/aplicación final de
+contenidos (las de cierre del 6.3) mejor en individual, para comprobar
+con certeza la adquisición personal. Además, pidió una **figura propia**
+de elaboración visual mostrando la distribución del aula, coherente con
+el módulo (comunicación/habilidades sociales).
+
+**Hallazgo normativo nuevo**: en las **Orientaciones pedagógicas
+oficiales del propio módulo 0017** (RD 1074/2012, texto re-verificado
+tras reinicio de contenedor desde `https://www.boe.es/boe/dias/2012/08/15/pdfs/BOE-A-2012-10866.pdf`),
+dentro de las líneas de actuación en el proceso de enseñanza-aprendizaje:
+**"El trabajo en equipo: pequeño y gran grupo."** Esta cita, no usada en
+ningún otro punto del documento, sustituye el placeholder genérico "RD
+de título X" que proponía la guía, y conecta directamente con la
+estrategia de aprendizaje cooperativo ya fijada en el 6.2.
+
+**Figura del aula — proceso de diseño** (varias iteraciones con Pepe):
+Pepe propuso, basándose en un centro real que conoció, un aula con 3
+zonas permanentes: filas de mesas individuales/por parejas delante, y
+detrás una isla grande (cabe toda la clase) más varias islas pequeñas
+(3-5 alumnos). Usado el dato real ya existente en el punto 2.2
+(`Plantilla_PD_Unificada.docx`): **grupo de 18 alumnos y alumnas** (no
+la ratio oficial, que sigue sin confirmar y en rojo — ver §2.1). Reparto
+final: filas 3×6 = 18 puestos; 4 islas pequeñas (5+5+4+4=18); 1 isla
+grande.
+- Primera versión: islas dibujadas como bloques de color sólido →
+  Pepe pidió representarlas como mesas individuales agrupadas.
+- Corregido: islas pequeñas = mesas individuales (mismo tamaño que las
+  de las filas) juntadas en racimo. Varias iteraciones de maquetación
+  para evitar solapamientos (ver imágenes enviadas en el chat).
+- Pepe aclaró que la **isla grande no necesita ser 18 mesas unidas**,
+  basta con representarla como una única mesa grande con capacidad
+  para los 18 — más realista que un bloque de pupitres soldados.
+- Ajuste final: mesas individuales de las filas redibujadas más
+  pequeñas, al mismo tamaño que las de las islas pequeñas, para
+  coherencia visual (es el mismo mobiliario).
+
+**Texto final del 6.4** (título elegido: "Organización del espacio.
+Agrupamientos" — una de las dos formas que ofrecía la guía, no las dos
+combinadas):
+- Párrafo 1: cita de las Orientaciones pedagógicas del RD 1074/2012 +
+  enlace breve al 6.2 (aprendizaje cooperativo, sin repetirlo).
+- Párrafo 2: secuencia gran grupo → pequeño grupo → parejas →
+  individual, con la razón de por qué el cierre (refuerzo/recuperación/
+  ampliación, enlazando al 6.3) se hace en individual.
+- Párrafo 3: aclaración de que esta secuencia es distinta del "criterio
+  temporal" de clasificación de agrupamientos (evita confundir
+  "duración del agrupamiento" con "momento de la sesión").
+- Criterios A) temporal, B) funcional, C) tamaño — tal cual la guía.
+- Figura del aula, con pie de figura explicando las 3 zonas, el dato
+  real de 18 alumnos (enlazando al 2.2) y que la ratio real sigue sin
+  confirmar.
+
+Documento final enviado a Pepe (`Punto_6.4_Organizacion_Espacio.docx`,
+texto + figura embebida). Pepe pidió reducir el tamaño de la imagen dos
+veces (primero a 4 pulgadas de ancho, luego a menos de media página);
+tamaño final: **2,8 pulgadas de ancho**. Cabe en 1 página, comprobado
+con LibreOffice. **No insertado todavía en ningún docx del repo** — lo
+añade él mismo.
+
 ### Pendiente
 - **Confirmar el 6.3 con la preparadora el martes 15/12/2026** y cerrar
-  definitivamente según su respuesta a las 5 preguntas de arriba.
+  definitivamente según su respuesta a las 6 preguntas preparadas.
 - Terminar la introducción general del punto 6 (falta la definición
   académica con autor para "metodología" en general — Anijovich y
   Díaz Barriga no sirven para esto, solo para 6.1/6.2; Pepe intentó
   descargar un libro de Pozo/Anijovich sin éxito; y decidir la pata
   autonómica — ver 22.1).
-- Seguir con el resto del punto 6 (6.4 a 6.7), según guía de la
+- Seguir con el resto del punto 6 (6.5 a 6.7), según guía de la
   preparadora.
 - Aplicar la nota crítica permanente de §22: revisar y actualizar el
   punto 6 cada vez que se añada algo nuevo al diseñar las 12 UT —
   ahora incluye también comprobar que las 12 herramientas/productos de
-  la caja de herramientas (2.4) sigan coherentes con lo que se diseñe.
+  la caja de herramientas (2.4) sigan coherentes con lo que se diseñe,
+  y que la secuencia de agrupamientos del 6.4 encaje con las
+  actividades reales de cada UT.
 - Sigue pendiente de antes: revisar `EVALUACION_CRITERIAL.pdf` y
   `BASES_REGULADORAS_CONVOCATORIA.pdf`; barrido de anonimización en
   `Plantilla_Entrega3_0017_Habilidades_Sociales.docx`; y todo lo
