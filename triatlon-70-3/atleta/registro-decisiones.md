@@ -3,6 +3,13 @@
 > Un apunte por cada cambio relevante en el plan: qué cambió, por qué, y con
 > qué datos se justificó. Orden cronológico, más reciente arriba.
 
+## 2026-12-13 — Revisión completa del plan a petición del atleta: dos pendientes detectados
+- El atleta pide revisar todo el plan desde el principio (plan-maestro.md, las 10 semanas de semana-actual.md, zonas-y-metricas.md, registro de decisiones).
+- Estructura general correcta: jornadas de baloncesto coherentes entre ficheros, ciclo A/B/C del fin de semana rotando bien (A-B-C-A-B-C sin saltos), fases según fechas fijadas.
+- **Pendiente 1 — test CSS desfasado**: el último test fue el 2 de octubre, con regla de repetirlo cada 6-8 semanas (vencía entre el 13-27 de noviembre). Hoy, 13 de diciembre, son 10.5 semanas — ~3 semanas fuera de ventana. Todos los ritmos de natación dados a diario siguen basados en ese test.
+- **Pendiente 2 — ninguna semana de descarga aplicada en Base**: `plan-maestro.md` fija una semana de descarga cada 4 semanas en Base (empezó 2 nov). La semana 4 (23-29 nov) debería haber sido de descarga y no lo fue; llevamos 6 semanas seguidas a volumen pleno. Probablemente relacionado con el apagón de COROS (sin señal de carga/recuperación que lo disparara), pero la regla es por calendario, no reactiva.
+- **Decisión del atleta**: dejarlo para más adelante, no tocar el plan ahora. Queda registrado aquí como pendiente a retomar cuando él lo pida — no se actúa por iniciativa propia mientras tanto.
+
 ## 2026-10-26 — Check-in 6:30: brick del domingo, recuperación cae a "Fatigued" justo antes de Base
 - Sábado 24 (día del conflicto social ride/partido): solo gimnasio registrado en COROS (40:45, 17 series) — ni ride ni partido aparecen, sin confirmar qué pasó realmente.
 - Domingo 25: brick grande — bici 81.01km (3:21:13, 24.2km/h) + carrera 10.53km (53:12, 5:03/km, FC media 166, nada suave). Parece que el social ride se trasladó al domingo con una carrera dura detrás, en vez de las opciones (a)/(b)/(c) planteadas.
