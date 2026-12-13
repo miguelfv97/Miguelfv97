@@ -93,6 +93,16 @@ misma semana.
 | 12 | Domingo 31/01/2027 | La Almazara C.B. Sierra Espuña (fuera) | 19:00 |
 | 13 | Sábado 06/02/2027 | **DESCANSA** (jornada libre, sin partido) | — |
 
+**Confirmado por el atleta (2026-12-13): estas fechas son orientativas de
+verdad** — el partido puede moverse entre sábado y domingo de la misma
+jornada, a veces confirmándose solo el día antes (ocurrió en la jornada 8:
+tabla decía sábado 12/12, el partido real fue el domingo 13/12, con el
+brick de la Semana C hecho el sábado en su lugar). **Por eso cada check-in
+diario del fin de semana debe preguntar/verificar cuál es el día de
+partido real de esa semana, no asumir la fecha de esta tabla** — la tabla
+sigue siendo la referencia de qué jornada toca y contra quién, no de qué
+día exacto cae.
+
 **Hueco sin partido conocido: del 19/12/2026 al 10/01/2027** (~3 semanas,
 parón navideño) — coincide con lo ya anotado en `atleta/disponibilidad-semanal.md`
 sobre diciembre. En esas semanas los dos días de fin de semana quedan

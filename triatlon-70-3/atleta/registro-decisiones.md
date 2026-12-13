@@ -3,6 +3,11 @@
 > Un apunte por cada cambio relevante en el plan: qué cambió, por qué, y con
 > qué datos se justificó. Orden cronológico, más reciente arriba.
 
+## 2026-12-13 — Regla nueva: el día de partido puede moverse de sábado a domingo (y viceversa), confirmar día a día
+- El atleta avisa: el partido de la jornada 8 (tabla decía sábado 12/12) se trasladó al domingo 13/12 — hizo el brick de la Semana C el sábado (día libre real) en vez del domingo como yo había asumido.
+- Esto confirma que las fechas de `plan-maestro.md` son solo orientativas de verdad: el partido puede cambiar de sábado a domingo (o al revés) dentro de la misma jornada, a veces confirmándose recién el día antes.
+- Se corrige `plan/semana-actual.md` (12-13 dic) para reflejar lo que pasó realmente, y se añade una nota permanente en `plan-maestro.md` para que todo check-in de fin de semana futuro verifique el día de partido real en vez de asumir la fecha de la tabla de jornadas.
+
 ## 2026-12-13 — Revisión completa del plan a petición del atleta: dos pendientes detectados
 - El atleta pide revisar todo el plan desde el principio (plan-maestro.md, las 10 semanas de semana-actual.md, zonas-y-metricas.md, registro de decisiones).
 - Estructura general correcta: jornadas de baloncesto coherentes entre ficheros, ciclo A/B/C del fin de semana rotando bien (A-B-C-A-B-C sin saltos), fases según fechas fijadas.

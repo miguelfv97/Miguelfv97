@@ -243,5 +243,5 @@ Oro CB Sierramar, fuera, 19:30) deja el domingo 13 libre — toca brick.
 | Mié 9 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | Sin carrera estructurada — sin confirmar vía COROS (caído) | — |
 | Jue 10 dic | Series de calidad + baloncesto | Séptima semana de calidad en Base | 6x1000m progresivos (Potencia Aeróbica→Umbral→Resistencia Anaeróbica) | ☐ |
 | Vie 11 dic | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` | ☐ |
-| Sáb 12 dic | Baloncesto: partido (jornada 8, Ciky Oro CB Sierramar, fuera, 19:30) | Día de partido, a cero | Sin entreno estructurado | — |
-| Dom 13 dic | **Semana C — brick** | Transición y piernas cansadas | Bici moderada-larga (Resistencia Aeróbica-Potencia Aeróbica) + transición rápida + carrera corta suave (Recuperación/Resistencia Aeróbica, 10-20 min) | ☐ |
+| Sáb 12 dic | Libre (el partido se trasladó al domingo) | — | **Brick realizado** (Semana C del ciclo) — bici moderada-larga + transición + carrera corta, según lo dado el 12 dic. | ☐ |
+| Dom 13 dic | Baloncesto: partido (jornada 8, Ciky Oro CB Sierramar, fuera, 19:30 — trasladado del sábado) | Día de partido, a cero | Sin entreno estructurado | — |
