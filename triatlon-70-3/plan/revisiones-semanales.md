@@ -46,26 +46,40 @@ maratón del sábado, con datos reales de COROS.
   ningún test formal desde la última vez (umbral de carrera 4:32/km vía
   COROS, FTP 180W sin test independiente) — se actualizará si cambia.
 
-## Avance mensual — octubre y noviembre 2026 (sin datos COROS reales)
+## Avance mensual — noviembre 2026 (COROS reconectado el 14 dic, revisión retroactiva)
 
-No ha sido posible hacer el avance mensual de octubre (recuperación del
-maratón del 3 oct, sin test ni comparación relevante esos días) ni el de
-noviembre con el detalle habitual: **el conector de COROS lleva caído
-desde el 31 de octubre y sigue sin autorizar a fecha de hoy (1 dic,
-32 días seguidos)** — no hay volumen, ritmos ni carga reales que comparar
-para todo noviembre.
+El conector estuvo caído del 31 de octubre al 13 de diciembre (44 días).
+Con los datos reales recuperados de golpe el 14 de diciembre, esto es lo
+que pasó realmente en noviembre (comparado con septiembre, el último mes
+con cifras reales — octubre sigue sin comparación limpia por la
+recuperación del maratón):
 
-Lo que sí se sabe, por lo registrado manualmente día a día en
-`plan/semana-actual.md`:
-- El cumplimiento de sesiones de gimnasio, natación y carrera de calidad
-  ha sido consistente durante noviembre (fase Base, 3 sesiones de fuerza/
-  semana + natación 2x/semana + series de carrera los jueves), sin
-  incidencias reportadas por el atleta.
-- Arrancó el ciclo de 3 semanas del fin de semana (A/B/C) el 7-8 de
-  noviembre y ha completado dos vueltas completas sin choques relevantes
-  con el calendario de baloncesto.
-- Sin test CSS nuevo (el de natación tocaría repetirlo cada 6-8 semanas
-  desde el 2 de octubre, así que ya estaría en ventana) ni test de FTP —
+- **Carrera**: ~86.5 km en 10 sesiones (vs ~99 km en 7 salidas en
+  septiembre) — menos volumen total, pero más sesiones cortas repartidas
+  (el patrón de "series de calidad" de los jueves, varias veces registrado
+  como un 5K corto a ritmo fuerte ~4:35-4:37/km en vez del 6x1000m completo
+  de ~10km previsto). La tirada larga del domingo sí se cumplió todas las
+  semanas (11-17 km según semana B del ciclo).
+- **Bici**: ~253 km en 5 salidas, incluyendo dos salidas largas de 80+ km
+  (semanas A del ciclo) — volumen similar o algo por debajo de septiembre
+  (~301 km, 5 salidas), coherente con que noviembre tiene menos salidas
+  largas que septiembre (solo 2 Semana-A completas en el mes).
+- **Natación**: ~17 km en 9 sesiones, incluyendo la sesión única de
+  3.05 km del 27 de noviembre (la "Rutina 3k - técnica fondo" que se
+  analizó y programaste tú mismo) — buena frecuencia (2x/semana sostenida),
+  ritmos en el rango 2:23-2:35/100m, coherentes con las zonas de CSS
+  (sin test nuevo, siguen siendo las del 2 de octubre).
+- **Fuerza**: 19 sesiones en el mes (~4.4/semana) — por encima de las
+  3 sesiones/semana previstas en Base, consistente con el patrón ya
+  conocido de hacer más volumen del pedido sin que afecte a la
+  recuperación.
+- Recuperación y carga durante el apagón no se pudieron verificar en
+  directo, pero los datos retroactivos de carga de diciembre (ratio
+  0.90-1.43, siempre "Optimized"/"Maintaining") sugieren que noviembre
+  tampoco tuvo sobrecarga real.
+- Sin test CSS nuevo (tocaría repetirlo cada 6-8 semanas desde el 2 de
+  octubre, así que ya estaría en ventana desde finales de noviembre) ni
+  test de FTP —
   zonas de ritmo/potencia sin cambios: carrera umbral 4:27-4:53/km,
   natación CSS 2:29/100m, bici FTP 180W (sin test independiente).
 - En cuanto el conector vuelva a autorizar, se revisará en bloque todo

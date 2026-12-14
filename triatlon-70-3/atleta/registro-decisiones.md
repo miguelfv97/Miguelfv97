@@ -3,6 +3,13 @@
 > Un apunte por cada cambio relevante en el plan: qué cambió, por qué, y con
 > qué datos se justificó. Orden cronológico, más reciente arriba.
 
+## 2026-12-14 — COROS reconecta tras 44 días caído: revisión retroactiva completa
+- El conector volvió a autorizar hoy, tras caerse el 31 de octubre (44 días, 2 de noviembre a 13 de diciembre sin datos reales).
+- Se revisan de golpe los 63 registros de actividad de todo el periodo. Cumplimiento general bueno: fuerza ~4.4 sesiones/semana (por encima de las 3 previstas), natación 2x/semana sostenida, tirada larga del domingo cumplida todas las semanas según el ciclo A/B/C.
+- Hallazgos concretos de la última semana (7-13 dic): el martes 8 y el jueves 10 se sustituyeron por sesiones distintas a las previstas (bici en vez de gimnasio+natación; natación corta en vez de la serie de calidad de carrera) — sin explicación del atleta. El brick del sábado 12 fue bastante más grande de lo prescrito en Base (bici 80.55km + carrera 15.43km, más propio de fase Pico).
+- Recuperación (83%, Normal) y carga (ratio 0.90-1.43, siempre "Optimized"/"Maintaining") durante diciembre no muestran ninguna señal de sobrecarga — se actualiza `plan/semana-actual.md` (semana 7-13 dic) y `plan/revisiones-semanales.md` (avance mensual de noviembre, antes marcado como "sin datos reales") con las cifras reales.
+- No se pregunta por sensaciones — no hay ninguna señal real que lo justifique, todo dentro de rango saludable.
+
 ## 2026-12-13 — Regla nueva: el día de partido puede moverse de sábado a domingo (y viceversa), confirmar día a día
 - El atleta avisa: el partido de la jornada 8 (tabla decía sábado 12/12) se trasladó al domingo 13/12 — hizo el brick de la Semana C el sábado (día libre real) en vez del domingo como yo había asumido.
 - Esto confirma que las fechas de `plan-maestro.md` son solo orientativas de verdad: el partido puede cambiar de sábado a domingo (o al revés) dentro de la misma jornada, a veces confirmándose recién el día antes.

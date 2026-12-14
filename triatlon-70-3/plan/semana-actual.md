@@ -230,18 +230,25 @@ entreno estructurado, igual que cualquier sábado sin partido hasta ahora.
 
 ## Semana del 7 al 13 de diciembre de 2026 — sexta semana de la fase Base
 
-**COROS sigue caído** (desde el 31 de octubre, 38º día hoy) — seguimos sin
-poder confirmar cumplimiento real ni recuperación/carga.
+**COROS reconectó el 14 de diciembre** — esta semana ya se revisa con datos
+reales (ver más abajo).
 
 **Semana C del ciclo**: la jornada 8 de baloncesto (sábado 12 dic, vs Ciky
 Oro CB Sierramar, fuera, 19:30) deja el domingo 13 libre — toca brick.
 
 | Fecha | Disciplina | Objetivo | Duración / estructura | Creada en COROS |
 |---|---|---|---|---|
-| Lun 7 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | Ver `rutinas/fuerza.md` — sin confirmar vía COROS (caído) | — |
-| Mar 8 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | 3x400m a 2:33-2:36/100m — sin confirmar vía COROS (caído) | ☐ |
-| Mié 9 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | Sin carrera estructurada — sin confirmar vía COROS (caído) | — |
-| Jue 10 dic | Series de calidad + baloncesto | Séptima semana de calidad en Base | 6x1000m progresivos (Potencia Aeróbica→Umbral→Resistencia Anaeróbica) | ☐ |
-| Vie 11 dic | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` | ☐ |
-| Sáb 12 dic | Libre (el partido se trasladó al domingo) | — | **Brick realizado** (Semana C del ciclo) — bici moderada-larga + transición + carrera corta, según lo dado el 12 dic. | ☐ |
-| Dom 13 dic | Baloncesto: partido (jornada 8, Ciky Oro CB Sierramar, fuera, 19:30 — trasladado del sábado) | Día de partido, a cero | Sin entreno estructurado | — |
+| Lun 7 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | **Cumplido y más**: gimnasio 1:51:07 (41 series) + carrera extra 10.16km (54:42, 5:23/km, FC145) no prevista. | ☐ |
+| Mar 8 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | **No se hizo lo previsto**: ni gimnasio ni natación registrados — en su lugar, bici 32.70km (1:48:53, 18.0km/h, FC126). | ☐ |
+| Mié 9 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | **Cumplido**: gimnasio 1:28:24 (46 series). | ☐ |
+| Jue 10 dic | Series de calidad + baloncesto | Séptima semana de calidad en Base | **No se hizo lo previsto**: sin carrera registrada — en su lugar, natación corta 700m (16:51). La serie de 6x1000m no se hizo esta semana. | ☐ |
+| Vie 11 dic | Natación de calidad (3 rondas) | — | **Cumplido y más**: natación 2.00km (52:27) — más volumen del mínimo de 3 rondas (~1.2km). | ☐ |
+| Sáb 12 dic | Libre (el partido se trasladó al domingo) | — | **Brick realizado, con bastante más volumen del previsto**: bici 80.55km (3:24:28, 23.6km/h, FC131) + carrera 15.43km (1:19:59, 5:11/km, FC153) — mucho más que el "brick moderado" de Base, más parecido a un brick de fase Pico. | ☐ |
+| Dom 13 dic | Baloncesto: partido (jornada 8, Ciky Oro CB Sierramar, fuera, 19:30 — trasladado del sábado) | Día de partido, a cero | **Más de lo esperado para día de partido**: gimnasio ligero 43:20 (19 series, FC94 — intensidad muy baja, probablemente activación). | — |
+
+**Nota (14 dic)**: el martes y el jueves de esta semana se sustituyeron por
+sesiones distintas a las previstas (bici en vez de gimnasio+natación el
+martes, natación corta en vez de la serie de calidad del jueves) — sin
+palabra del atleta sobre el motivo. Recuperación y carga se mantienen
+sanas (ver check-in del 14 dic), así que no hay señal de alarma, solo se
+deja constancia.
