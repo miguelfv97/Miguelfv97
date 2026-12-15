@@ -252,3 +252,16 @@ martes, natación corta en vez de la serie de calidad del jueves) — sin
 palabra del atleta sobre el motivo. Recuperación y carga se mantienen
 sanas (ver check-in del 14 dic), así que no hay señal de alarma, solo se
 deja constancia.
+
+## Semana del 14 al 20 de diciembre de 2026 — séptima semana de la fase Base
+
+**COROS conectado** — se confirma cumplimiento real cada día.
+
+**Jornada 9 de baloncesto**: tabla dice sábado 19 dic (vs Gestiona Energias
+C.B. Molina Wolves, 17:00) — **confirmar el día real cada check-in**, ya
+que la semana pasada se trasladó de sábado a domingo (ver nota del
+2026-12-13 en `atleta/registro-decisiones.md`).
+
+| Fecha | Disciplina | Objetivo | Duración / estructura | Creada en COROS |
+|---|---|---|---|---|
+| Lun 14 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | **No se hizo lo previsto**: sin gimnasio registrado — en su lugar, carrera corta y rápida 5.08km (21:45, 4:17/km, FC160) no prevista. | ☐ |
