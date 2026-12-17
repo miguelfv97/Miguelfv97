@@ -266,3 +266,4 @@ que la semana pasada se trasladó de sábado a domingo (ver nota del
 |---|---|---|---|---|
 | Lun 14 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | **No se hizo lo previsto**: sin gimnasio registrado — en su lugar, carrera corta y rápida 5.08km (21:45, 4:17/km, FC160) no prevista. | ☐ |
 | Mar 15 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | **Parcial**: natación 1.20km (33:20, 2:28/100m, FC136) — menos del 1.6km previsto, y sin gimnasio de pierna registrado. | ☐ |
+| Mié 16 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | **Cumplido**: gimnasio 1:03:44 (19 series) + pilates 46:38 (extra, no previsto). | ☐ |
