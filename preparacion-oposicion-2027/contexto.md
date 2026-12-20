@@ -2746,22 +2746,65 @@ U)") ya que la imagen no lleva texto propio. Documento reenviado a
 Pepe (`Punto_6.4_Organizacion_Espacio.docx`, figura a 5,5 pulgadas de
 ancho × 0,92 de alto, cabe en 1 página).
 
+### 22.6 — Punto 6.5, Organización del tiempo/Horarios — CERRADO (20/12/2026)
+
+Pepe pidió, sin texto previo del vídeo (no le cargaba esa parte), un
+cuadro horario semanal: horario general de 15:00 a 21:00 de lunes a
+viernes, 6 sesiones de 55 min, recreo diario de 17:45 a 18:15, y
+resaltadas en un único color las 5 horas semanales del módulo:
+lunes y martes de 15:00 a 16:50, y jueves de 16:50 a 17:45 (encaja
+exacto: 2+2+1 sesiones de 55 min = 5 sesiones/horas).
+
+**Verificación normativa nueva** (BOE/BORM, antes de redactar el
+párrafo introductorio): fechas oficiales de inicio y fin del curso
+2026-2027 para FP Grado Superior en la Región de Murcia — **14 de
+septiembre de 2026 a 21 de junio de 2027** —, obtenidas de la
+**Resolución de 8 de junio de 2026, de la Dirección General de Centros
+Educativos e Infraestructuras, por la que se establece el período
+lectivo del curso escolar 2026-2027** (BORM núm. 132, 11/06/2026, Anexo
+I — PDF oficial descargado y verificado línea a línea). **Distinta de
+la Resolución de 4 de agosto de 2026** (esa es de la Dirección General
+de FP, sobre duración de la FEM, ya usada en el punto 1.3 — no
+confundirlas). Las 5 horas semanales/155 horas totales del módulo ya
+estaban verificadas de antes (Orden de 21/09/2026, BORM 222, Anexo
+LXX — ver §3/§14), reutilizadas aquí sin repetir la cita completa, solo
+enlazando al punto 1.1.
+
+**Figura del horario** (`draw_horario.py`, en `/tmp`, no en el repo):
+tabla semanal con columna de horas fusionada por franjas, fila de
+RECREO fusionada horizontalmente, y las celdas de lunes/martes
+(15:00-16:50) fusionadas verticalmente en un único bloque por día
+(a petición de Pepe, en vez de dos celdas separadas) — cada bloque
+coloreado lleva dentro el código y nombre del módulo ("0017.
+Habilidades sociales").
+
+Documento final enviado a Pepe (`Punto_6.5_Organizacion_Tiempo.docx`):
+párrafo con las fechas de inicio/fin de curso, párrafo con las horas
+semanales del módulo y el horario, imagen del horario (400 dpi,
+enviada también suelta para descarga directa por el problema de
+calidad al copiar ya conocido — ver 22.5), y una frase de cierre sobre
+que el horario semanal completo del grupo incluye también el resto de
+módulos de 2º curso. Cabe en 1 página.
+
 ### Pendiente
-- **Confirmar el 6.3 con la preparadora el martes 15/12/2026** y cerrar
-  definitivamente según su respuesta a las 6 preguntas preparadas.
+- **Confirmar el 6.3 con la preparadora** — la tutoría estaba prevista
+  para el martes 15/12/2026; a 20/12/2026 todavía no se ha informado
+  del resultado. Preguntar a Pepe qué dijo la preparadora sobre las 6
+  preguntas preparadas, para cerrar el 6.3 en firme.
 - Terminar la introducción general del punto 6 (falta la definición
   académica con autor para "metodología" en general — Anijovich y
   Díaz Barriga no sirven para esto, solo para 6.1/6.2; Pepe intentó
   descargar un libro de Pozo/Anijovich sin éxito; y decidir la pata
   autonómica — ver 22.1).
-- Seguir con el resto del punto 6 (6.5 a 6.7), según guía de la
+- Seguir con el resto del punto 6 (6.6 y 6.7), según guía de la
   preparadora.
 - Aplicar la nota crítica permanente de §22: revisar y actualizar el
   punto 6 cada vez que se añada algo nuevo al diseñar las 12 UT —
   ahora incluye también comprobar que las 12 herramientas/productos de
   la caja de herramientas (2.4) sigan coherentes con lo que se diseñe,
-  y que la secuencia de agrupamientos del 6.4 encaje con las
-  actividades reales de cada UT.
+  que la secuencia de agrupamientos del 6.4 encaje con las actividades
+  reales de cada UT, y que el horario del 6.5 siga siendo compatible
+  si cambia algo del diseño de las UT.
 - Sigue pendiente de antes: revisar `EVALUACION_CRITERIAL.pdf` y
   `BASES_REGULADORAS_CONVOCATORIA.pdf`; barrido de anonimización en
   `Plantilla_Entrega3_0017_Habilidades_Sociales.docx`; y todo lo
