@@ -2716,6 +2716,36 @@ de imagen independiente (`figura_aula_hires.png`) para que Pepe la
 inserte directamente en Google Docs ("Insertar → Imagen → Subir desde
 el ordenador"), sin pasar por el portapapeles de Word.
 
+**REVISIÓN COMPLETA DE LA FIGURA (20/12/2026) — sustituye al plano de
+las 3 zonas de arriba.** Pepe pidió, en una sesión posterior, cambiar
+el enfoque: en vez del plano del aula con 3 zonas fijas y permanentes,
+algo más parecido a la "Figura 2" de ejemplo de la propia guía de la
+preparadora (varias distribuciones por separado, en pequeño, sin texto
+dentro del dibujo). **Confirmado explícitamente por Pepe que esta
+figura sustituye al plano anterior**: el aula ya no tiene zonas fijas,
+se reorganiza según la actividad que toque trabajar.
+
+Nueva figura (`draw_agrupamientos_v2.py`, en `/tmp`, no en el repo):
+4 distribuciones en una fila, sin texto dentro de la imagen, todas con
+las 18 mesas del grupo real:
+- **Individual**: 18 mesas sueltas (6×3).
+- **Por parejas**: 9 parejas de mesas (3 filas × 3 parejas).
+- **Grupos reducidos**: 3 grupos de 6 mesas cada uno.
+- **Gran grupo**: las 18 mesas formando una **U** (como en el ejemplo
+  de la propia preparadora) — iterado dos veces: primera versión con
+  mesas de distinto tamaño en los laterales/base de la U ("descuadrada",
+  según Pepe), corregida a las 18 mesas con el mismo tamaño exacto.
+
+Texto del 6.4 actualizado en consecuencia: el párrafo antes de la
+figura ya no habla de "distribución física" fija, sino de que "el aula
+se reorganiza en cada momento según el tipo de actividad que se vaya a
+desarrollar, pudiendo adoptarse, entre otras, las siguientes
+distribuciones"; se añadió un pie de figura en cursiva ("De izquierda a
+derecha: individual, por parejas, en pequeño grupo y en gran grupo (en
+U)") ya que la imagen no lleva texto propio. Documento reenviado a
+Pepe (`Punto_6.4_Organizacion_Espacio.docx`, figura a 5,5 pulgadas de
+ancho × 0,92 de alto, cabe en 1 página).
+
 ### Pendiente
 - **Confirmar el 6.3 con la preparadora el martes 15/12/2026** y cerrar
   definitivamente según su respuesta a las 6 preguntas preparadas.
