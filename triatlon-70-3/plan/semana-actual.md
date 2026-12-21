@@ -267,6 +267,26 @@ que la semana pasada se trasladó de sábado a domingo (ver nota del
 | Lun 14 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | **No se hizo lo previsto**: sin gimnasio registrado — en su lugar, carrera corta y rápida 5.08km (21:45, 4:17/km, FC160) no prevista. | ☐ |
 | Mar 15 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | **Parcial**: natación 1.20km (33:20, 2:28/100m, FC136) — menos del 1.6km previsto, y sin gimnasio de pierna registrado. | ☐ |
 | Mié 16 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | **Cumplido**: gimnasio 1:03:44 (19 series) + pilates 46:38 (extra, no previsto). | ☐ |
-| Jue 17 dic | Series de calidad + baloncesto | Octava semana de calidad en Base | **Sin actividad registrada en COROS** — ni carrera ni baloncesto. Tampoco hay datos de salud (FC, sueño) desde el 16 dic, posible fallo de sincronización del reloj más que falta de entreno real; pendiente de confirmar con el atleta. | ☐ |
-| Vie 18 dic | Natación de calidad (3 rondas) | — | **Sin datos en COROS** — tercer día seguido sin ningún dato (ni pasos, ni FC, ni sueño) desde el 16 dic. Parece un fallo de sincronización del reloj, no necesariamente falta de entreno; pendiente de confirmar con el atleta. | ☐ |
-| Sáb 19 dic | Baloncesto: partido (jornada 9, Gestiona Energias C.B. Molina Wolves, 17:00) — **sin confirmar si fue hoy o se movió al domingo** | Día de partido, a cero (si fue hoy) | **Sin datos en COROS** (0 pasos) — cuarto día seguido sin datos, reloj probablemente sin sincronizar. Pendiente de confirmar con el atleta qué día fue el partido realmente. | — |
+| Jue 17 dic | Series de calidad + baloncesto | Octava semana de calidad en Base | **No se hizo lo previsto** (dato recuperado tras el retraso de sincronización): gimnasio 1:14:59 (30 series) — sin carrera registrada, la serie de calidad no se hizo. | ☐ |
+| Vie 18 dic | Natación de calidad (3 rondas) | — | **No se hizo lo previsto**: sin ninguna actividad registrada este día (confirmado tras la sincronización — no fue solo un fallo del reloj). | ☐ |
+| Sáb 19 dic | Baloncesto: partido (jornada 9, Gestiona Energias C.B. Molina Wolves, 17:00) | Día de partido, a cero | **Más de lo esperado para día de partido**: gimnasio ligero 40:23 (18 series) — no aparece actividad de partido (normal, nunca se trackean), no se puede confirmar si jugó. | — |
+| Dom 20 dic | **Semana A — bici larga continua** | Volumen y resistencia específica de bici | **Más de lo previsto, brick grande**: bici 80.50km (3:16:02, 24.6km/h, FC131) + carrera 10.03km (47:02, 4:41/km, FC164 — ritmo fuerte) — mucho más que la bici larga sola prevista, con una carrera detrás nada suave. | ☐ |
+
+## Semana del 21 al 27 de diciembre de 2026 — octava semana de la fase Base
+
+**Empieza el parón navideño de baloncesto**: la jornada 9 (sáb 19 dic) fue
+el último partido antes del hueco del 19/12 al 10/01 (~3 semanas, ver
+`plan-maestro.md`). **Los dos días de este fin de semana (26-27 dic)
+quedan libres de baloncesto** — por indicación explícita de
+`plan-maestro.md` para este tramo, se recupera bici larga y carrera larga
+**por separado** (un día cada una) en vez de forzar el ciclo A/B/C.
+
+| Fecha | Disciplina | Objetivo | Duración / estructura | Creada en COROS |
+|---|---|---|---|---|
+| Lun 21 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | Ver `rutinas/fuerza.md` | ☐ |
+| Mar 22 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | 3x400m a 2:33-2:36/100m | ☐ |
+| Mié 23 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | Sin carrera estructurada | ☐ |
+| Jue 24 dic | Series de calidad + baloncesto (si hay entreno en Nochebuena) | Novena semana de calidad en Base | 6x1000m progresivos (Potencia Aeróbica→Umbral→Resistencia Anaeróbica) | ☐ |
+| Vie 25 dic | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` — ajustar si el día de Navidad no da margen | ☐ |
+| Sáb 26 dic | Libre (sin partido) | Bici larga continua | Resistencia Aeróbica (101-135W), progresión suave desde el máximo ya probado | ☐ |
+| Dom 27 dic | Libre (sin partido) | Carrera larga continua | Resistencia Aeróbica (5:25-6:24/km), sin bici antes | ☐ |

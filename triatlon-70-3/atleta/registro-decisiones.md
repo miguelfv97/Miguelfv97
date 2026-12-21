@@ -3,6 +3,11 @@
 > Un apunte por cada cambio relevante en el plan: qué cambió, por qué, y con
 > qué datos se justificó. Orden cronológico, más reciente arriba.
 
+## 2026-12-21 — Datos del 17-20 dic se recuperan tras retraso de sincronización; arranca el parón navideño
+- Durante los check-ins del 18-20 dic se reportó "sin datos" varios días seguidos (parecía fallo del reloj). Resultó ser un retraso de sincronización: al consultar de nuevo el 21 dic, los datos del 17, 19 y 20 dic aparecen completos (el 18 dic sigue sin ninguna actividad, confirmado que no fue solo un fallo técnico).
+- Se corrige `plan/semana-actual.md`: jueves 17 (gimnasio en vez de la serie de calidad), viernes 18 (nada registrado, no se hizo natación), sábado 19 (gimnasio ligero, partido no verificable por COROS como siempre) y domingo 20 (brick grande no previsto: bici 80.50km + carrera 10.03km a ritmo fuerte, en vez de solo la bici larga de Semana A).
+- La jornada 9 de baloncesto (sáb 19 dic) fue el último partido antes del hueco navideño confirmado en `plan-maestro.md` (19/12 al 10/01). Se añade la semana del 21-27 dic aplicando la indicación ya prevista para este tramo: los dos días del próximo fin de semana (26-27 dic) quedan libres de baloncesto, así que se recupera bici larga y carrera larga por separado en vez de forzar el ciclo A/B/C.
+
 ## 2026-12-14 — COROS reconecta tras 44 días caído: revisión retroactiva completa
 - El conector volvió a autorizar hoy, tras caerse el 31 de octubre (44 días, 2 de noviembre a 13 de diciembre sin datos reales).
 - Se revisan de golpe los 63 registros de actividad de todo el periodo. Cumplimiento general bueno: fuerza ~4.4 sesiones/semana (por encima de las 3 previstas), natación 2x/semana sostenida, tirada larga del domingo cumplida todas las semanas según el ciclo A/B/C.
