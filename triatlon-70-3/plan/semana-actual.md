@@ -283,8 +283,8 @@ quedan libres de baloncesto** — por indicación explícita de
 
 | Fecha | Disciplina | Objetivo | Duración / estructura | Creada en COROS |
 |---|---|---|---|---|
-| Lun 21 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | Ver `rutinas/fuerza.md` | ☐ |
-| Mar 22 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | 3x400m a 2:33-2:36/100m | ☐ |
+| Lun 21 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | **Cumplido y más**: gimnasio 1:25:36 (32 series) + natación extra 1.68km (41:14) no prevista. | ☐ |
+| Mar 22 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | **Parcial**: gimnasio 1:07:14 (15 series) — cumplido pero con pocas series; sin natación, en su lugar carrera corta y rápida 5.15km (22:57, 4:27/km, FC160) no prevista. | ☐ |
 | Mié 23 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | Sin carrera estructurada | ☐ |
 | Jue 24 dic | Series de calidad + baloncesto (si hay entreno en Nochebuena) | Novena semana de calidad en Base | 6x1000m progresivos (Potencia Aeróbica→Umbral→Resistencia Anaeróbica) | ☐ |
 | Vie 25 dic | Natación de calidad (3 rondas) | — | Ver `rutinas/sesiones-triatlon.md` — ajustar si el día de Navidad no da margen | ☐ |
