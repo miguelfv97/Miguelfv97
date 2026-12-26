@@ -287,6 +287,6 @@ quedan libres de baloncesto** — por indicación explícita de
 | Mar 22 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | **Parcial**: gimnasio 1:07:14 (15 series) — cumplido pero con pocas series; sin natación, en su lugar carrera corta y rápida 5.15km (22:57, 4:27/km, FC160) no prevista. | ☐ |
 | Mié 23 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | **No se hizo lo previsto**: sin gimnasio registrado. | ☐ |
 | Jue 24 dic | Series de calidad + baloncesto (Nochebuena, con margen de ajuste ofrecido) | Novena semana de calidad en Base | **Descanso total** — sin entreno estructurado, consistente con la flexibilidad ofrecida por ser víspera de Navidad. FC en reposo y sueño vuelven a rango normal (45-51bpm, 6h54-7h23 de sueño). | ☐ |
-| Vie 25 dic | Natación de calidad (3 rondas) — Navidad, con margen de ajuste | — | Ver `rutinas/sesiones-triatlon.md` — opcional hoy por ser Navidad | ☐ |
-| Sáb 26 dic | Libre (sin partido) | Bici larga continua | Resistencia Aeróbica (101-135W), progresión suave desde el máximo ya probado | ☐ |
-| Dom 27 dic | Libre (sin partido) | Carrera larga continua | Resistencia Aeróbica (5:25-6:24/km), sin bici antes | ☐ |
+| Vie 25 dic | Natación de calidad (3 rondas) — Navidad, con margen de ajuste | — | **Se adelantó la bici larga**: en vez de natación, bici 80.50km (3:08:47, 25.6km/h, FC135) — el día de Navidad se usó para la tirada larga de bici prevista para el sábado. | ☐ |
+| Sáb 26 dic | Libre (sin partido) — **bici larga ya hecha el 25 dic**, ver nota | Según cómo llegue el atleta | La bici larga del fin de semana ya está hecha (ayer). Hoy puede ser descanso o la carrera larga adelantada si el cuerpo responde bien — a decidir con el atleta. | ☐ |
+| Dom 27 dic | Libre (sin partido) | Carrera larga continua (si no se adelantó al sábado) | Resistencia Aeróbica (5:25-6:24/km), sin bici antes | ☐ |
