@@ -289,4 +289,21 @@ quedan libres de baloncesto** — por indicación explícita de
 | Jue 24 dic | Series de calidad + baloncesto (Nochebuena, con margen de ajuste ofrecido) | Novena semana de calidad en Base | **Descanso total** — sin entreno estructurado, consistente con la flexibilidad ofrecida por ser víspera de Navidad. FC en reposo y sueño vuelven a rango normal (45-51bpm, 6h54-7h23 de sueño). | ☐ |
 | Vie 25 dic | Natación de calidad (3 rondas) — Navidad, con margen de ajuste | — | **Se adelantó la bici larga**: en vez de natación, bici 80.50km (3:08:47, 25.6km/h, FC135) — el día de Navidad se usó para la tirada larga de bici prevista para el sábado. | ☐ |
 | Sáb 26 dic | Libre (sin partido) — **bici larga ya hecha el 25 dic**, ver nota | Según cómo llegue el atleta | **Día suave, bien elegido**: bici corta y ligera 32.29km (1:35:41, 20.3km/h, FC137) — no la carrera larga, descanso relativo. FC en reposo vuelve a 45-49bpm, sueño 9h24min — la señal de fatiga se resolvió. | ☐ |
-| Dom 27 dic | Libre (sin partido) | Carrera larga continua (si no se adelantó al sábado) | Resistencia Aeróbica (5:25-6:24/km), sin bici antes | ☐ |
+| Dom 27 dic | Libre (sin partido) | Carrera larga continua (si no se adelantó al sábado) | **Cumplido**: carrera 20.18km (1:52:57, 5:36/km, FC151) — dentro de Resistencia Aeróbica, bien ejecutada. | ☐ |
+
+## Semana del 28 de diciembre de 2026 al 3 de enero de 2027 — novena semana de la fase Base
+
+**Sigue el parón navideño de baloncesto** (hasta la jornada 10, domingo 10
+de enero) — ambos días de cada fin de semana quedan libres; se recupera
+bici larga y carrera larga por separado en vez del ciclo A/B/C, igual que
+la semana pasada.
+
+| Fecha | Disciplina | Objetivo | Duración / estructura | Creada en COROS |
+|---|---|---|---|---|
+| Lun 28 dic | Gimnasio Rutina A (tren superior) + baloncesto | Rutina normal de lunes | Ver `rutinas/fuerza.md` | ☐ |
+| Mar 29 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | 3x400m a 2:33-2:36/100m | ☐ |
+| Mié 30 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | Sin carrera estructurada | ☐ |
+| Jue 31 dic | Series de calidad + baloncesto (si hay entreno en Nochevieja) | Décima semana de calidad en Base | 6x1000m progresivos — con margen de ajuste por ser Nochevieja | ☐ |
+| Vie 1 ene | Natación de calidad (3 rondas) | — | Con margen de ajuste por ser Año Nuevo | ☐ |
+| Sáb 2 ene | Libre (sin partido) | Bici larga continua | Resistencia Aeróbica (101-135W) | ☐ |
+| Dom 3 ene | Libre (sin partido) | Carrera larga continua | Resistencia Aeróbica (5:25-6:24/km) | ☐ |
