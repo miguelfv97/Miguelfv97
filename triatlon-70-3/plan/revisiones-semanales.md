@@ -85,6 +85,39 @@ recuperación del maratón):
 - En cuanto el conector vuelva a autorizar, se revisará en bloque todo
   octubre-noviembre y se podrá dar un avance real con cifras.
 
+## Avance mensual — diciembre 2026 (comparado con noviembre 2026)
+
+- **Carrera**: ~103 km en 9 salidas (vs ~86.5 km en 10 salidas en
+  noviembre) — más volumen total con menos sesiones: dos tiradas largas de
+  20+ km (6 y 27 dic) y una más de 15.43 km (brick del 12 dic), pero la
+  serie de calidad de los jueves se perdió varias veces (10, 17 y 31 dic
+  sin la sesión completa de 6x1000m).
+- **Bici**: ~387.5 km en 6 salidas (vs ~253 km en 5 salidas en noviembre)
+  — notable subida de volumen, con **cuatro salidas de ~80 km** (5, 12, 20
+  y 25 dic) en vez de las dos de noviembre — la bici está claramente en
+  mejor momento de forma que hace un mes.
+- **Natación**: ~9.8 km en 6 sesiones (vs ~17 km en 9 sesiones en
+  noviembre) — caída notable de frecuencia y volumen. Varios viernes de
+  calidad se perdieron por completo (18 y 23 dic) y una sesión del martes
+  quedó en solo 700 m (10 dic) — la disciplina que más prioridad necesita
+  es la que menos atención ha tenido este mes.
+- **Fuerza**: 14 sesiones en el mes (vs 19 en noviembre) — bajada
+  coherente con las fiestas navideñas (miércoles 23 y algún otro día sin
+  gimnasio), aunque sigue sin haber ninguna semana por debajo de 2
+  sesiones.
+- **Recuperación y carga**: sanas todo el mes (ratio de carga 0.90-1.43,
+  siempre "Optimized"/"Maintaining"; FC en reposo con dos episodios
+  puntuales de subida a 54 bpm — 23 y 28 dic, ambos coincidiendo con
+  fines de semana de mucho volumen/fiestas — que se resolvieron solos en
+  1-2 días sin intervención necesaria).
+- Sin test CSS nuevo (sigue pendiente, acordado con el atleta dejarlo
+  para más adelante) ni test de FTP — zonas de ritmo/potencia sin
+  cambios: carrera umbral 4:27-4:53/km, natación CSS 2:29/100m, bici FTP
+  180W.
+- **Lectura del mes**: bici y carrera larga muy sólidas; natación es la
+  disciplina a vigilar de cara a enero — recuperar la frecuencia de 2x/
+  semana en cuanto termine el parón navideño de baloncesto (10 de enero).
+
 ## Plantilla
 
 ### Semana del [FECHA] al [FECHA]
