@@ -304,6 +304,6 @@ la semana pasada.
 | Mar 29 dic | Gimnasio (pierna) + natación aeróbica | Rutina normal de martes | **Parcial**: gimnasio 1:08:12 (21 series) — sin natación registrada. | ☐ |
 | Mié 30 dic | Gimnasio (complementario) + baloncesto | Rutina normal de miércoles | **No se hizo lo previsto**: sin gimnasio — en su lugar, natación 2.25km (54:06, 2:30/100m, FC137) no prevista. | ☐ |
 | Jue 31 dic | Series de calidad + baloncesto (Nochevieja, con margen de ajuste ofrecido) | Décima semana de calidad en Base | **Versión corta, como se ofreció**: carrera 6.52km (37:43, 5:47/km, FC155) — más suave que la serie completa, coherente con ser víspera de Año Nuevo. | ☐ |
-| Vie 1 ene | Natación de calidad (3 rondas) | — | Con margen de ajuste por ser Año Nuevo | ☐ |
+| Vie 1 ene | Natación de calidad (3 rondas) | — | **No se hizo lo previsto**: en su lugar, bici 32.32km (1:38:36, 19.7km/h) + carrera 10.03km (50:56, 5:05/km, FC159) — natación sigue sin recuperarse, ya van varias semanas seguidas perdiéndose. | ☐ |
 | Sáb 2 ene | Libre (sin partido) | Bici larga continua | Resistencia Aeróbica (101-135W) | ☐ |
 | Dom 3 ene | Libre (sin partido) | Carrera larga continua | Resistencia Aeróbica (5:25-6:24/km) | ☐ |
